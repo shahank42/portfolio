@@ -2,15 +2,47 @@
   <div class="grid md:grid-cols-[1fr_minmax(0,var(--width-landing-container))_1fr] border-input">
     <div class="hidden md:block col-start-1 [--color:var(--color-gutter-edge)] bg-[image:repeating-linear-gradient(315deg,_var(--color)_0,_var(--color)_1px,_transparent_0,_transparent_50%)] bg-[size:10px_10px] bg-fixed border-b border-input"></div>
 
-    <a
-      href="/cv"
-      class="font-inter text-surface-foreground border-b hover:bg-secondary/75 w-full h-full grid grid-cols-[var(--width-gutter)_auto_var(--width-gutter)]"
+    <div
+      class="font-inter text-surface-foreground border-b border-input w-full h-full grid grid-cols-[var(--width-gutter)_minmax(0,1fr)_var(--width-gutter)]"
     >
       <span class="border-x border-input"></span>
-      <span class="block md:hidden text-xs py-2 md:py-3 text-center truncate px-8 font-inter">check out my resumé</span>
-      <span class="hidden md:block text-sm py-2 md:py-3 text-center truncate px-8 font-inter">no nonsense, just check out my resumé</span>
-      <span class="border-x  border-input"></span>
-    </a>
+      <div class="flex flex-col md:flex-row items-center justify-center md:justify-between gap-1.5 md:gap-4 py-2 md:py-3 px-4 md:px-8 text-xs md:text-sm font-inter">
+        <a
+          href="/cv"
+          class="hover:underline underline-offset-4 transition-colors"
+        >
+          <span class="md:hidden">check out my resumé</span>
+          <span class="hidden md:inline">no nonsense, just check out my resumé</span>
+        </a>
+        <nav aria-label="Contact links" class="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-surface-foreground">
+          <a
+            href="mailto:shounakghosh42@gmail.com"
+            class="hover:underline underline-offset-4 transition-colors"
+          >
+            shounakghosh42@gmail.com
+          </a>
+          <span aria-hidden="true" class="select-none opacity-50">/</span>
+          <a
+            href="https://www.linkedin.com/in/shahank42"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hover:underline underline-offset-4 transition-colors"
+          >
+            linkedin
+          </a>
+          <span aria-hidden="true" class="select-none opacity-50">/</span>
+          <a
+            href="https://github.com/shahank42"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hover:underline underline-offset-4 transition-colors"
+          >
+            github
+          </a>
+        </nav>
+      </div>
+      <span class="border-x border-input"></span>
+    </div>
 
     <div class="hidden md:block overflow-hidden [--color:var(--color-gutter-edge)] bg-[image:repeating-linear-gradient(315deg,_var(--color)_0,_var(--color)_1px,_transparent_0,_transparent_50%)] bg-[size:10px_10px] bg-fixed border-b border-input"></div>
   </div>
