@@ -14,13 +14,13 @@ import TextPilotProjectImage from "../assets/projects/text-pilot.png";
 
 export const CONTENT = {
   hero: {
-    sub: "hi i'm shahank42, a",
-    main1: "fullstack web dev",
-    main2: "+\npro keyboard smasher",
+    sub: "hi, i'm shounak ghosh",
+    main1: "full-stack, ai/llm",
+    main2: "& product engineer",
     paragraph1:
       "i write performant and scalable software. been writing code ever since i got access to a computer back in 2009.",
     paragraph2:
-      "need someone to help you build the next biggest thing? i've got your back.",
+      "looking for full-stack sde, ai/llm engineer, or product engineer roles — available to join immediately.",
     tools: [
       {
         label: "Typescript",
