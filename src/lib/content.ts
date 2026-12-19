@@ -5,6 +5,16 @@ import DeviconNextjs from "../assets/icons/DeviconPlainNextjs.svg";
 import Hono from "../assets/icons/Hono.svg";
 import Postgres from "../assets/icons/Postgres.svg";
 import Typescript from "../assets/icons/Typescript.svg";
+import Python from "../assets/icons/Python.svg";
+import Nodejs from "../assets/icons/Nodejs.svg";
+import Electron from "../assets/icons/Electron.svg";
+import Aws from "../assets/icons/Aws.svg";
+import Redis from "../assets/icons/Redis.svg";
+import Docker from "../assets/icons/Docker.svg";
+import AiSdk from "../assets/icons/AiSdk.svg";
+import Mastra from "../assets/icons/Mastra.svg";
+import Langfuse from "../assets/icons/Langfuse.svg";
+import Mcp from "../assets/icons/Mcp.svg";
 
 import aiRecoveryProjectImage from "../assets/projects/ai-recovery.png";
 import sophistAIProjectImage from "../assets/projects/sophist-ai.png";
@@ -49,6 +59,46 @@ export const CONTENT = {
       {
         label: "PostgreSQL",
         Icon: Postgres,
+      },
+      {
+        label: "Python",
+        Icon: Python,
+      },
+      {
+        label: "Node.js",
+        Icon: Nodejs,
+      },
+      {
+        label: "Electron",
+        Icon: Electron,
+      },
+      {
+        label: "AWS",
+        Icon: Aws,
+      },
+      {
+        label: "Redis",
+        Icon: Redis,
+      },
+      {
+        label: "Docker",
+        Icon: Docker,
+      },
+      {
+        label: "AI SDK",
+        Icon: AiSdk,
+      },
+      {
+        label: "Mastra",
+        Icon: Mastra,
+      },
+      {
+        label: "Langfuse",
+        Icon: Langfuse,
+      },
+      {
+        label: "MCP",
+        Icon: Mcp,
       },
     ],
   },
