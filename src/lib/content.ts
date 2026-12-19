@@ -86,6 +86,15 @@ export const CONTENT = {
   },
   projects: [
     {
+      key: "sophist-ai",
+      label: "SophistAI",
+      image: sophistAIProjectImage,
+      link: "https://sophistai.app",
+      description:
+        "A live AI study SaaS that turns messy, multi-page exam syllabi into clear, interactive mind maps. Built after winning 1st place at Diversion 2k25 out of 200+ teams, now with 10k+ views and 700+ users.",
+      type: "live product",
+    },
+    {
       key: "textpilot",
       label: "TextPilot",
       image: TextPilotProjectImage,
@@ -94,16 +103,6 @@ export const CONTENT = {
       description:
         "TextPilot is a self-hostable and soon installable WhatsApp client with an AI Co-pilot!",
       type: "side project",
-    },
-    {
-      key: "sophist-ai",
-      label: "SophistAI",
-      image: sophistAIProjectImage,
-      link: "https://sophistai.app",
-      github: "#",
-      description:
-        "Struggling with a messy, multi-page syllabus before exams? SophistAI turns it into a clear, interactive mind map— so you can study smarter, not harder. 10k+ views, 700+ users.",
-      type: "hackathon",
     },
     {
       key: "pchat",

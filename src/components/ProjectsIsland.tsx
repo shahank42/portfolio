@@ -94,59 +94,62 @@ export const ProjectsIsland = ({
         ))}
       </TabsList>
 
-      {projects.map((project: Project) => (
-        <TabsContent
-          key={project.key}
-          value={project.key}
-          className="md:border-l border-input"
-        >
-          <img
-            src={project.image.src}
-            width={project.image.width}
-            height={project.image.height}
-            className="border-b border-input"
-          />
-          <div className="flex flex-col">
-            <span className="py-3 px-4 font-inter text-sm text-secondary-foreground/75">
-              {project.description}
-            </span>
-            <div className="grid grid-cols-2 place-items-center">
-              <Button variant="ghost" asChild>
-                <a
-                  className="h-full py-3 font-inter text-xs w-full rounded-none border-t border-r border-input"
-                  href={project.link}
-                  target="_blank"
-                >
-                  Open Link <SquareArrowOutUpRightIcon />
-                </a>
-              </Button>
+      {projects.map((project: Project) => {
+        const hasGithub = Boolean(project.github && project.github !== "#");
 
-              {project.github === "#" ? (
-                <Button
-                  variant="ghost"
-                  className="h-full py-3 font-inter text-xs w-full rounded-none border-t border-input"
-                  disabled
-                >
-                  Source Code
-                  <GithubIcon />
+        return (
+          <TabsContent
+            key={project.key}
+            value={project.key}
+            className="md:border-l border-input"
+          >
+            <img
+              src={project.image.src}
+              width={project.image.width}
+              height={project.image.height}
+              className="border-b border-input"
+            />
+            <div className="flex flex-col">
+              <span className="py-3 px-4 font-inter text-sm text-secondary-foreground/75">
+                {project.description}
+              </span>
+              <div
+                className={cn(
+                  "grid place-items-center",
+                  hasGithub ? "grid-cols-2" : "grid-cols-1",
+                )}
+              >
+                <Button variant="ghost" asChild>
+                  <a
+                    className={cn(
+                      "h-full py-3 font-inter text-xs w-full rounded-none border-t border-input",
+                      hasGithub && "border-r",
+                    )}
+                    href={project.link}
+                    target="_blank"
+                  >
+                    Open Link <SquareArrowOutUpRightIcon />
+                  </a>
                 </Button>
-              ) : (
-                <a
-                  className={cn(
-                    buttonVariants({ variant: "ghost" }),
-                    "h-full py-3 font-inter text-xs w-full rounded-none border-t border-input",
-                  )}
-                  href={project.github}
-                  target="_blank"
-                >
-                  Source Code
-                  <GithubIcon />
-                </a>
-              )}
+
+                {hasGithub && (
+                  <a
+                    className={cn(
+                      buttonVariants({ variant: "ghost" }),
+                      "h-full py-3 font-inter text-xs w-full rounded-none border-t border-input",
+                    )}
+                    href={project.github}
+                    target="_blank"
+                  >
+                    Source Code
+                    <GithubIcon />
+                  </a>
+                )}
+              </div>
             </div>
-          </div>
-        </TabsContent>
-      ))}
+          </TabsContent>
+        );
+      })}
     </Tabs>
   );
 };
