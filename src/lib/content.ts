@@ -141,7 +141,7 @@ export const CONTENT = {
       image: sophistAIProjectImage,
       link: "https://sophistai.app",
       description:
-        "A live AI study SaaS that turns messy, multi-page exam syllabi into clear, interactive mind maps. Built after winning 1st place at Diversion 2k25 out of 200+ teams, now with 10k+ views and 700+ users.",
+        "A live AI study SaaS I built solo that turns messy, multi-page exam syllabi into clear, interactive mind maps. Won 1st place at Diversion 2k25 out of 200+ teams, with 10k+ views in its first week and 800+ users to date. After improving the flow, 30% more users create their first subject after onboarding.",
       type: "live product",
     },
     {
